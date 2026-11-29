@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-11-29 — Substrate: distributed embodiment (author clarification)
+
+Adds [`substrate/2026-11-29-distributed-embodiment.md`](substrate/2026-11-29-distributed-embodiment.md). The author stated, while cross-referencing a religious tradition against v5.1, that "God is embodied in each of us through the processes." The document shows canon already carries this as the identity end of the Layer I.F identity-with / derivation-of variable (held open; unchanged), names one wording gap (Layer I Part V's "not a being. Not a person" can be read as unembodied; no version applies the word *embodied* to the Omni Force), proposes a clarifying sentence for the v5.5 draft without applying it, and files the session's cross-reference as a labelled derivation. Outcome class: **stipulation (operator decision)**; not Forcing-Tested. Iteration Ledger row 27. No released version is edited.
+
 ### 2026-11-23 — Merged the 2026-10-31 container branch; corrected the neutrino record
 
 Merges `substrate/2026-10-31-container-superposition` (author frame: everything is a container; the neutrino half of the Koide run, first done 2026-10-31). Both branches had added `framework/tests/koide-neutrino.md` and `koide_neutrino.py`; the 2026-10-31 files keep those names, and the 2026-11-23 rerun becomes test 1c, `koide-neutrino-weights.md` + `koide_neutrino_weights.py` (the version sealed with PRED-005 stays recoverable as `git show 168156c:framework/tests/koide_neutrino.py`). **Correction:** the entries below say the neutrino step was "previously held as not runnable"; that was true of the default branch only. It had been run on 2026-10-31, with newer inputs, and reached the same result. With the newer inputs (DESI DR2 cap 0.064 eV) the weight on normal ordering rises from ≈95% to ≈97%. Substrate files dated 2026-11-23 are not edited. **No released file edited; base code unchanged.**
