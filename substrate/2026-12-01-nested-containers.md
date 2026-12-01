@@ -2,7 +2,7 @@
 
 *Substrate document · 2026-12-01 · Recorded in session with the author (Cameron Garlick) while analysing maternal and paternal DNA, with the mitochondrion as test object · Loads v5.1–v5.4, [`2026-10-31-container-superposition.md`](2026-10-31-container-superposition.md), [`2026-09-28-conservation-level.md`](2026-09-28-conservation-level.md), [`2026-10-20-estimate-protocol.md`](2026-10-20-estimate-protocol.md), [`audit/claims/CLAIM-021.md`](../audit/claims/CLAIM-021.md) and the [Cell Atlas](../tasks/cell-atlas/README.md) as prior substrate*
 
-> **Status: substrate, not canon.** It records nine author statements, runs each through the Forcing Test against measured biology and physics, and names what each bears on. Nothing here edits a released version. No canon variable is narrowed; two narrowings are **proposed** and wait for the author. The Forcing-Test reads below were made in session by an AI and are a first run, not a ruling.
+> **Status: substrate, not canon.** It records nine author statements, runs each through the Forcing Test against measured biology and physics, and names what each bears on. Nothing here edits a released version. No canon variable is narrowed; one narrowing and one wording are **proposed** and wait for the author. The Forcing-Test reads below were made in session by an AI and are a first run, not a ruling.
 
 **Mode:** Contribute (substrate + Cell Atlas area). Loaded: the documents above, `framework/registers.md`, `framework/gaps.md`, the Cell Atlas. Not loaded: v5.1 in full.
 
@@ -171,7 +171,7 @@ Tests: A Ground · B Uniqueness · C Direction · D Falsifiability (v5.3 §1). O
 | Should canon assert the functional half (b) of "nothing is discarded"? | CLAIM-021; F-067; IG-01 | An organelle-scale instance: damaging mtDNA variants are removed in the germ line (T9, T10) and failing mitochondria are destroyed (T12). The outer container keeps the filtered population, not the removed variants. Consistent with the audit's restatement (*the discriminating structure is conserved; the discarded item is not*). Does not support (b) as written. | unchanged; evidence added |
 | Is the mutation rate an optimum? | IG-04; F-068 | A second genome in the same cell runs about 10× faster (T3) and is kept in bounds by outside filtering (T9, T10) rather than by lowering the rate. Shows two regimes exist; does not show either is an optimum. | held open |
 | Self-container vs. contained at cell scale | 2026-10-31 §2 | The mitochondrion is a former self-container now contained (T4, T5; STAGE-018); the transition has recurred (T17) and is reversible in outcome (T15, T16). | new instances |
-| Cell Atlas: mitochondria | [`tasks/cell-atlas/README.md`](../tasks/cell-atlas/README.md) | Area opened: L0 loop, L1–L2 breakdown, 19 anchors, gap register, three new patterns. | L0 mapped |
+| Cell Atlas: mitochondria | [`tasks/cell-atlas/README.md`](../tasks/cell-atlas/README.md) | Area opened: L0 loop, L1–L2 breakdown, 18 anchors, gap register, three new patterns. | L0 mapped |
 | Stage 18 label and scope | STAGE-018 | Loss cases (T15, T16) and a repeat case (T17) for the audit to log if the author wants them there. | author's call |
 
 ---
