@@ -31,11 +31,14 @@ Each run ends with:
 | --- | --- | --- |
 | Plasma membrane | [`membrane/README.md`](membrane/README.md) · gaps: [`membrane/gaps.md`](membrane/gaps.md) | L0 mapped; 11 L1 categories queued; 1 L4 pilot (out of order) |
 | **Function area:** information — filter, keep, erase, update | [`information/README.md`](information/README.md) · gaps: [`information/gaps.md`](information/gaps.md) | L0 mapped; 6 L1 categories queued |
-| *(next: cytoskeleton, nucleus, ER, Golgi, mitochondria, lysosome, …)* | — | — |
+| Mitochondria (structure area; carries its own record and line of descent) | [`mitochondria/README.md`](mitochondria/README.md) · gaps: [`mitochondria/gaps.md`](mitochondria/gaps.md) | L0 mapped; 9 L1 categories queued; 18 measured anchors |
+| *(next: cytoskeleton, nucleus, ER, Golgi, lysosome, …)* | — | — |
 
 ## Files
 
 - [`membrane/`](membrane/README.md) — the membrane breakdown, its gap register, and its runs.
+- [`information/`](information/README.md) — the information function area and its gap register.
+- [`mitochondria/`](mitochondria/README.md) — the mitochondria breakdown and its gap register.
 - [`patterns.md`](patterns.md) — the cross-process pattern catalogue. This is where "the algorithm/patterns from each" accumulate.
 - [`scripts/`](scripts/) — reproducible checks, Python standard library only (same convention as [`framework/tests/`](../../framework/tests/README.md)).
 
