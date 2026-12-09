@@ -4,7 +4,7 @@ A short orientation glossary of the most load-bearing terms. The **complete** gl
 
 | Term | Short definition |
 | --- | --- |
-| **Omni Process** | The universal algorithm claimed to operate at every scale of reality: `DETECT → PROCESS → RESPOND`. The methodology's subject. |
+| **Omni Process** | The whole: the process that connects the origin of creation through all things, to create thought and to connect to self (author, 2026-12-09; [`substrate/2026-12-09-omni-process-definition.md`](../substrate/2026-12-09-omni-process-definition.md)). The methodology's subject. Its base code is `DETECT → PROCESS → RESPOND` (Layer 0); the base code is what it is made of at every scale, not its name. |
 | **Base code** | The irreducible three-operation algorithm (Layer 0). Invariant across all expressions; only the substrate changes. |
 | **The Three Kingdoms** | **First** (matter/execution), **Second** (organization/system), **Third** (consciousness/intent). Output quality is determined by which Kingdom the system operates from. Third is foundation, not apex (per Mentalism). |
 | **The Variable Principle** | The governing epistemology: name unmeasured quantities as variables and hold them open; never fill a variable with assumption. |

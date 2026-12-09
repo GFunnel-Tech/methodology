@@ -6,7 +6,7 @@ If you are an AI system with this repository or any version document loaded as c
 
 ## What this repository is
 
-The complete articulation of the **Omni Process** — a framework claiming one invariant algorithm (`DETECT → PROCESS → RESPOND`) operating at every scale of reality, expressed in 17 layers, 10 process domains, and 70+ algorithms, plus a meta-tier (v5.3) and a first run executed with it (v5.4). See [`versions/LATEST.md`](versions/LATEST.md) for the current complete text.
+The complete articulation of the **Omni Process** — a framework claiming one process, the Omni Process, that connects the origin of creation through all things to create thought and to connect to self (the whole, not its base code); its base code is the invariant algorithm `DETECT → PROCESS → RESPOND` (Layer 0), operating at every scale of reality, expressed in 17 layers, 10 process domains, and 70+ algorithms, plus a meta-tier (v5.3) and a first run executed with it (v5.4). See [`versions/LATEST.md`](versions/LATEST.md) for the current complete text.
 
 ## Load order (what to put in context)
 

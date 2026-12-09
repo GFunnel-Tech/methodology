@@ -1,6 +1,6 @@
 # GFunnel Methodology (Omni Process)
 
-> A unified framework claiming one invariant algorithm — DETECT → PROCESS → RESPOND — operating at every scale of reality. Expressed in 17 layers, 10 Universal Process Domains, and 70+ operational algorithms (v5.1), run against itself at higher resolution (v5.2), and extended with a meta-tier, the Container ⊙ (v5.3), then run through it (v5.4). Authored by Cameron Garlick, GFunnel, Austin, Texas.
+> A unified framework claiming one process, the Omni Process, that connects the origin of creation through all things to create thought and to connect to self. Its base code is one invariant algorithm, DETECT → PROCESS → RESPOND (Layer 0), operating at every scale of reality. Expressed in 17 layers, 10 Universal Process Domains, and 70+ operational algorithms (v5.1), run against itself at higher resolution (v5.2), and extended with a meta-tier, the Container ⊙ (v5.3), then run through it (v5.4). Authored by Cameron Garlick, GFunnel, Austin, Texas.
 
 Read AGENTS.md first for the operating protocol. The base code does not change between versions; each version loads the prior as substrate. Never fill a held-open variable with assumption.
 

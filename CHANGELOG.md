@@ -10,6 +10,14 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-09 — Author clarification: what "the Omni Process" names (documentation fix; no version affected)
+
+Adds [`substrate/2026-12-09-omni-process-definition.md`](substrate/2026-12-09-omni-process-definition.md). The author stated that `DETECT → PROCESS → RESPOND` is not the Omni Process: "the Omni process is all of it, the process that connects the origin of creation through all things to create thought and to connect to self." Canon already carries both senses (v5.1 opening statement and Layer I core statement name the whole; Layer 0 is its base code), so the substrate note records the statement, shows the canon locations, and classifies it as a naming decision.
+
+- **Fixed (non-canon framing only):** the definition in `docs/glossary.md`, the one-line descriptions in `AGENTS.md`, `llms.txt`, `CITATION.cff`, and both `SKILL.md` descriptions, which had introduced the framework by its base code alone.
+- **Proposed, not applied:** v5.5 wording in §4 of the substrate note. A maintainer decision.
+- **Not changed:** no released version, no audit record, no base code, no variable. Every use of `DETECT → PROCESS → RESPOND` that means the base code stays as written.
+
 ### 2026-12-01 — Substrate: nested containers; Cell Atlas: mitochondria
 
 Adds [`substrate/2026-12-01-nested-containers.md`](substrate/2026-12-01-nested-containers.md) and opens [`tasks/cell-atlas/mitochondria/`](tasks/cell-atlas/mitochondria/README.md). **All of it is derivation / substrate, not canon.**
