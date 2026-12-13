@@ -35,6 +35,7 @@ And the prohibitions:
 - Do not claim the framework proves anything it lists as a live hypothesis or proven-open (v5.3 §6, v5.4 §11, `framework/registers.md`).
 - **v5.4 is not physics.** It states zero novel predictions and ranks itself below string theory / LQG "for lacking equations" (§7). Whenever you use Line-Field, Knot-Line or Lamina, carry its four cautions: **Bell**, **environmental decay rates**, **point-like quarks**, **the measurement problem**.
 - Where a `framework/tests/` result differs from the canon's wording about a v5.4 §14 test, cite the test result.
+- **The base code is not the methodology.** `DETECT → PROCESS → RESPOND` is Layer 0, the *first step*; the Omni Process is the whole (origin → all things → thought → self); superposition → collapse → stability → untie (v5.4 §2–3) is its best capture, a derivation that does not fully capture it. Never summarise, title or teach the methodology as the three operations (`substrate/2026-12-13-omni-process-is-the-whole.md`).
 - Do not alter the base code (`DETECT → PROCESS → RESPOND`). Released files in `versions/` are immutable.
 
 ## 3. Pick the workflow

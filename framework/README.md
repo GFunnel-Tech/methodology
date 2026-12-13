@@ -2,6 +2,8 @@
 
 This is the **map** into the canonical methodology. Every link below points into the faithful full text in [`versions/`](../versions/README.md). Nothing here restates or overrides the canon — it is an index so humans and AI can jump straight to the layer, domain, algorithm, or register they need.
 
+> **Read this first:** the base code below is the *first step*, not the methodology. The Omni Process is the whole; its best single capture (not a full one) is the superposition → collapse → stability → untie loop, v5.4 §2–3.
+
 > **The base code:** `DETECT → PROCESS → RESPOND` — one invariant algorithm. The substrate changes (chemistry, biology, consciousness, economics, language, sales); the code does not. Every layer below is a "gene expression" of that base code.
 
 ## The maps
