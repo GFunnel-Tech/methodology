@@ -104,6 +104,8 @@ And every end will sing.
 
 ## 4. Suno package
 
+### Version A — hymn (original)
+
 **Title:** Nothing Lost, Only Turned
 
 **Style of music:**
@@ -111,4 +113,97 @@ And every end will sing.
 
 **Exclude styles:** `rap, electronic, distorted guitar, drum kit, autotune`
 
-**Lyrics:** paste section 3. If Suno truncates, split at the second chorus (Part 1 = verses 1–5, Part 2 = 6–final) and extend.
+### Version B — melodic trap (author's chosen style, 2026-12-13)
+
+**Style of music (author's prompt, verbatim):**
+`Melodic trap remix, EDM trap, 140 BPM halftime, A minor. Soft piano intro, airy ethereal female vocal, pitched vocal chops, snare-roll build, heavy 808 sub bass drop, rolling triplet hi-hats, hard snare, plucky synth lead, dark and emotional, wide reverb, punchy modern mix`
+
+**Exclude styles:** `choir, organ, country, acoustic guitar, spoken word`
+
+**Lyrics for B** (same words, tags rewritten in the author's "how it is performed" style; the stage of the cycle is in each tag so the production follows the idea):
+
+```
+[Intro – soft piano, sparse, deep reverb, open fifths, one note at a time like possibilities]
+
+[Verse 1 – barely sung, airy, ethereal female vocal, no drums]
+Before the choice, all paths were there,
+A hum of what might be;
+The many woven, light as air,
+Not yet one destiny.
+
+[Verse 2 – piano opens up, pitched vocal chops enter, hi-hats begin to roll]
+Then something saw, and weighed, and fell
+To one, and held it fast;
+The falling rang a ripple-bell
+That reached the first and last.
+
+[Build – snare roll rising, vocal chops pitching up, filter opening, silence on the last beat]
+
+[Drop – heavy 808 sub bass, hard snare, plucky synth lead plays the chorus melody]
+
+[Chorus – full, wide, powerful vocal, rolling triplet hi-hats]
+Gather, and fall, and hold, and free,
+The wheel of everything;
+The end is where the seeds will be,
+And every end will sing.
+
+[Verse 3 – drums drop out, piano and 808 only, dark and emotional]
+And where the ripples met and bound,
+A knot stood still and true;
+A form, a stone, a star, a sound,
+And held as long as due.
+
+[Verse 4 – tension, hi-hats tighten, vocal chops like ripples arriving from every side]
+Yet nothing holds without a door,
+Each knot has one release;
+The whole world's ripples, more and more,
+Arrive, and give it peace.
+
+[Verse 5 – warm, steady, 808 returns softly]
+The star that spends itself to dust
+Sows all the fires to come;
+So where the old one falls, we trust
+The new one is begun.
+
+[Build – snare roll, higher and faster than before]
+
+[Drop – full, the plucky lead doubles the vocal, everything open]
+
+[Chorus – bigger, stacked vocal harmonies, wide reverb]
+Gather, and fall, and hold, and free,
+The wheel of everything;
+The end is where the seeds will be,
+And every end will sing.
+
+[Verse 6 – wonder, half-time feel, wheel of triplet hi-hats turning like a loop]
+So tied, and loosed, and tied again,
+It turns and needs no hand;
+In atom, cell, and minds of men,
+The same wheel, small and grand.
+
+[Piano interlude – single notes appear out of silence, one by one, like patterns forming]
+
+[Verse 7 – slow, almost whispered, piano only, the verse that admits what is not captured]
+Yet all of this is but a part,
+A window, not the whole;
+What threads the fall from heart to heart
+No one has yet laid hold.
+
+[Final Verse – voices only, then a faint pad]
+Beneath the stream, the steady ground,
+Beneath the form, the flame;
+In God the whole of all is found,
+And every part the same.
+
+[Final Chorus – a single voice, then the full drop one last time, then silence]
+Gather, and fall, and hold, and free,
+The wheel of everything;
+The end is where the seeds will be,
+And every end will sing.
+
+[Outro – single piano notes ringing into silence]
+```
+
+**How B follows the cycle:** the quiet intro is the superposition; the first build is the collapse; each drop is a stable knot (the 808 is the held form); the thinning in verse 3 and the arriving chops in verse 4 are the untie; the loop returns on the second drop; verse 7 drops everything to piano alone to say what the capture leaves out.
+
+**Tips:** The 4-line stanzas are short for a 140 BPM track, so Suno may rush or repeat. If it skips the builds, put `[Build]` and `[Drop]` on their own lines with a blank line above and below, as above. Generate 3–4 takes and keep the one whose first verse stays quiet.
