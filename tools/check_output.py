@@ -24,6 +24,8 @@ What it checks (CLAUDE.md §1–§2; substrate/2026-10-20-estimate-protocol.md):
   BLOCKING  the phrase "held open" / "cannot be estimated" / "no way to know" used
             on a quantity while the answer gives it no value and no four-part
             reason (no prior / structure / analogue / trend).
+  BLOCKING  a sentence that equates the methodology / Omni Process with DETECT -> PROCESS -> RESPOND
+            (the base code is Layer 0, the first step; substrate/2026-12-13-omni-process-is-the-whole.md).
   WARNING   no "Mode:" line (Answer / Diagnose / Estimate / Both / Contribute).
 
 It is a linter, not a judge: it catches the failure the user's test exposed
@@ -46,7 +48,11 @@ GFunnel Methodology — operating rule (CLAUDE.md §1–2). Before reading anyth
 Every quantity you emit carries a tag — measured · forced · estimate · assumption · held-open · conflict — with a
 range and a falsifier on every estimate/assumption. A value may be omitted only when no prior, no structure, no
 analogue and no trend exists. Refusing to estimate where a base rate exists fails the protocol. Outputs are linted
-on Stop (tools/check_output.py): untagged estimate-shaped answers are sent back."""
+on Stop (tools/check_output.py): untagged estimate-shaped answers are sent back.
+THE BASE CODE IS NOT THE METHODOLOGY. DETECT -> PROCESS -> RESPOND is Layer 0, the first step. The Omni Process is the
+whole: origin of creation -> all things -> thought -> self. Its best single capture is superposition -> collapse ->
+stability -> untie (v5.4 sec 2-3; a derivation, not physics), and it does not fully capture it. Never describe, title or
+teach the methodology as the three operations alone (substrate/2026-12-13-omni-process-is-the-whole.md)."""
 
 TAG_RE = re.compile(
     r"(\[\s*tag\s*:\s*(measured|forced|estimate|assumption|held-open|conflict)[^\]]*\]"
@@ -65,6 +71,23 @@ REFUSAL_RE = re.compile(
     r"\b(held open|hold(ing)? (it|this|that|these) open|cannot be (estimated|predicted|known|calculated)|"
     r"no way to (know|estimate|predict)|impossible to (estimate|predict|know)|can'?t (estimate|predict|know))\b", re.I)
 REASON_RE = re.compile(r"\b(no prior|no structure|no analogue|no analog|no trend|four-part test|boundary gap|proven-open)\b", re.I)
+
+
+CODE_RE = r"detect\W{0,6}(?:\u2192|->|then|,|\+)?\W{0,6}process\W{0,6}(?:\u2192|->|then|,|\+)?\W{0,6}respond"
+EQUATE_RE = re.compile(
+    r"(?:\b(?:the\s+)?(?:gfunnel\s+)?(?:methodology|omni\s+process|framework)\b[^.\n]{0,40}?\b(?:is|=|means|boils down to|comes down to)\b[^.\n]{0,25}?" + CODE_RE + r")"
+    r"|(?:" + CODE_RE + r"[^.\n]{0,25}?\b(?:is|=)\b[^.\n]{0,25}?\b(?:the\s+)?(?:whole\s+)?(?:methodology|omni\s+process|framework)\b)",
+    re.I)
+HEDGE_RE = re.compile(r"\b(not|n't|never|only|first step|layer 0|base code|codon|just the|simply the first)\b", re.I)
+
+
+def equates_base_code(body: str) -> list[str]:
+    """Sentences that call the base code the methodology / the Omni Process, with no hedge."""
+    hits = []
+    for sent in re.split(r"(?<=[.!?])\s+|\n", body):
+        if EQUATE_RE.search(sent) and not HEDGE_RE.search(sent):
+            hits.append(sent.strip()[:120])
+    return hits
 
 
 def strip_code(text: str) -> str:
@@ -89,6 +112,13 @@ def lint(text: str) -> tuple[list[str], list[str]]:
             "A quantity is declined ('held open' / 'cannot be estimated') without the four-part reason "
             "(no prior, no structure, no analogue, no trend). Anything that has happened before has a prior: "
             "give the best value with a tag and a range, or state which of the four is absent.")
+    for hit in equates_base_code(body):
+        blocking.append(
+            "Calls the base code the methodology / the Omni Process: \"" + hit + "\". DETECT -> PROCESS -> RESPOND is Layer 0, "
+            "the FIRST STEP. The Omni Process is the whole (origin of creation -> all things -> thought -> self); its best "
+            "capture is superposition -> collapse -> stability -> untie (v5.4 sec 2-3), which does not fully capture it. "
+            "Rewrite without equating them (substrate/2026-12-13-omni-process-is-the-whole.md).")
+        break
     if (estimate_shaped or tags) and not MODE_RE.search(body):
         warnings.append("No 'Mode:' line. Say which mode you chose (Answer / Diagnose / Estimate / Both / Contribute) "
                         "and what you did not load (CLAUDE.md §1).")

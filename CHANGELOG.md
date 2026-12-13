@@ -10,6 +10,13 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-13 — Author clarification: the base code is the first step; guard moved into the always-read files (documentation fix; no version affected)
+
+Adds [`substrate/2026-12-13-omni-process-is-the-whole.md`](substrate/2026-12-13-omni-process-is-the-whole.md). The author stated that `DETECT → PROCESS → RESPOND` is "simply the first step", that the Omni Process is the entire process, and that superposition and stability is the best capture but does not fully capture it. The 2026-12-09 fix had corrected definitions only; an AI still reduced the methodology to its base code in a later session.
+
+- **Fixed (non-canon framing only):** the guard now sits in `CLAUDE.md` (top box), `AGENTS.md`, both `SKILL.md`, `llms.txt`, `framework/README.md`, `docs/glossary.md`, the SessionStart text, and a Stop-lint check in `tools/check_output.py`.
+- **Not changed:** no released version, no audit record, no base code, no variable. The capture is a derivation (v5.4 zero novel predictions; four cautions apply).
+
 ### 2026-12-09 — Author clarification: what "the Omni Process" names (documentation fix; no version affected)
 
 Adds [`substrate/2026-12-09-omni-process-definition.md`](substrate/2026-12-09-omni-process-definition.md). The author stated that `DETECT → PROCESS → RESPOND` is not the Omni Process: "the Omni process is all of it, the process that connects the origin of creation through all things to create thought and to connect to self." Canon already carries both senses (v5.1 opening statement and Layer I core statement name the whole; Layer 0 is its base code), so the substrate note records the statement, shows the canon locations, and classifies it as a naming decision.

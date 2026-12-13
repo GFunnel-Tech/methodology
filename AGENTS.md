@@ -8,6 +8,10 @@ If you are an AI system with this repository or any version document loaded as c
 
 The complete articulation of the **Omni Process** — a framework claiming one process, the Omni Process, that connects the origin of creation through all things to create thought and to connect to self (the whole, not its base code); its base code is the invariant algorithm `DETECT → PROCESS → RESPOND` (Layer 0), operating at every scale of reality, expressed in 17 layers, 10 process domains, and 70+ algorithms, plus a meta-tier (v5.3) and a first run executed with it (v5.4). See [`versions/LATEST.md`](versions/LATEST.md) for the current complete text.
 
+## The error AI makes most often
+
+**The base code is not the methodology.** `DETECT → PROCESS → RESPOND` is Layer 0, the *first step*. The Omni Process is the whole: origin of creation → all things → thought → self. Its best single capture is the superposition → collapse → stability → untie loop (v5.4 §2–3, a derivation, not physics), and that does not fully capture it. Never describe, title or teach the methodology as the three operations alone ([`substrate/2026-12-13-omni-process-is-the-whole.md`](substrate/2026-12-13-omni-process-is-the-whole.md)).
+
 ## Load order (what to put in context)
 
 1. **[`versions/v5.1/GFunnel-Methodology-v5.1.md`](versions/v5.1/GFunnel-Methodology-v5.1.md)** — the full architecture. Self-contained; no prior version required.
@@ -46,6 +50,7 @@ Apply this to your own outputs. Distinguish what is **measured**, what is **stru
 - Do not report an estimate or assumption as measured, and do not promote a variable the framework marks open to resolved. Estimating it, with its tag and range, is required, not forbidden.
 - Do not claim the framework proves something it explicitly lists as a live hypothesis or proven-open (see v5.3 §6, v5.4 §11, and [`framework/registers.md`](framework/registers.md)).
 - Do not present v5.4's constructs (Line-Field, Knot-Line, Lamina) as physics. v5.4 states **zero novel predictions** and files itself below string theory / LQG "for lacking equations" (§7). Carry its four required cautions — Bell, environmental decay rates, point-like quarks, the measurement problem — whenever you use it.
+- Do not call the base code the methodology, the Omni Process, a summary of either, or a title for either. It is the first step (Layer 0). The whole is the process from origin through all things to thought and self; the superposition-and-stability loop is its best capture and not a complete one.
 - Do not alter the base code. Iterations operate *on* the base; they do not rewrite it.
 - Do not write anything new into the methodology as its own until it has passed the **acceptance gate** ([`skills/gfunnel-methodology/workflows/accept.md`](skills/gfunnel-methodology/workflows/accept.md)): the whole methodology must prove it; imported material is non-self and stays labelled as borrowed; no random layers.
 
