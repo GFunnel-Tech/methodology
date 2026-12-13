@@ -13,40 +13,43 @@
 | "…forgotten as a dream" — nothing remains | Information conservation is "structurally guaranteed"; identity continuation is the **deepest open variable** (Part IX) | **Diverges on "forgotten"**; canon says information is not lost. The song says "nothing lost" about energy/information and asks about identity | measured (first law) / held-open (identity) |
 | "A thousand ages… like an evening gone" — time depends on vantage | Multi-Level Observation Principle (Layer I.F) | **Loose correspondence only** | assumption — falsifier: no operational definition of vantage-dependent duration is derived |
 
-**Correction (author, this session): the base code is not the methodology. The song under-represents the whole and is held for rework (gate stage 7).**
-
 Net: one strong hold, one divergence the song keeps open, one divergence it corrects. Disposition under the gate: **Documentation, not canon** (gate stages 1–3 only; nothing transcribed).
 
-## 2. Secrets encoded (decode sheet)
+## 2. Structure: a ladder up the layers (author: the base code is "simply the first step")
 
-| Where | Secret | Canon location | Tag + falsifier |
+Each verse is one rung of `framework/layers.md`. The base code is verse 1 and is *not* the point; it is the foot of the stair. Layers V–VII (Garlick Equilibrium, Shepherd's Way, ACE) are business applications and are left for other songs. Layer III (φ, Process Density) is skipped here because I could not make it honest in one verse. [tag: assumption — verse-to-layer mapping is my choice; author may reorder]
+
+| Verse | Layer | Secret | Tag + falsifier |
 |---|---|---|---|
-| V1 | Energy is conserved; form changes: continuation is guaranteed, termination is not | Energy Continuation, Resolution One | `measured` for energy conservation in closed accounting; the *extension to identity* is `held-open` |
-| V2 | Collapse seeds the next gradient (supernova → next star) | Resolution Four | `estimate`: true of the cited cases (stars, apoptosis); "universal" is a hypothesis. Falsifier: a major system whose collapse seeds no successor gradient |
-| V3 | The Dynamic Middle: not stillness, not storm; the balance point *moves* | Yin/Yang & Dynamic Middle (v5.1 L655–779) | `estimate`; falsifier: a system that stays optimal at a fixed point under changing conditions |
-| V4 | The Variable Principle: hold the unmeasured open, neither guess nor fret | Variable Principle (AGENTS.md) | `forced` (it is the method) |
-| V5 | Same algorithm at every scale; the ground beneath the forms | Correspondence; Layer 0 | `estimate`; falsifier: a scale where DETECT→PROCESS→RESPOND is absent |
-| Chorus | **See it, weigh it, answer** = the base code only (Layer 0). **It is not the methodology**: the Omni Process is the whole, from the origin of creation through all things to thought and self. This chorus is a placeholder pending the author's choice of what the song's central secret should be | Layer 0 | `forced` (definition of the base code); **superseded: needs rework** |
+| 1 | 0 Base code | See → weigh → answer: the first step only | `forced` (definition) |
+| 2 | I Three Kingdoms | Matter, law, mind; the highest is the ground the others rest in (Mentalism) | `estimate`; the ground-ness of mind is the canon's claim and **held-open** between personal and impersonal. Falsifier: a derivation of mind from matter that closes the observer loop |
+| 3 | I.D Dynamic Middle | Not stillness, not storm; the balance moves | `estimate`; falsifier: a system optimal at a fixed point under changing conditions |
+| 4 | I.E Energy Continuation | Energy conserved, form changes; collapse seeds the next gradient | `measured` (conservation); `estimate` ("universal"); falsifier: a collapse that seeds no successor gradient |
+| 5 | I.F/I.G Observation, Capsule | Every path explored leaves its map; nothing of information is lost | `estimate`; identity is `held-open` (Part IX) |
+| 6 | II Correspondence | Same pattern in seed and star | `estimate`; falsifier: a scale where the base code is absent |
+| 7 | IV Co-Creator | The observer is a local focus of the whole, not a stranger to it | `assumption` (Mentalism-dependent); falsifier as verse 2 |
+| 8 | ⊙ Container, Variable Principle | Hold the unmeasured open; neither guess nor fret | `forced` (it is the method) |
+| 9 | I Part V | Ground beneath form; God as the whole, every part the same | `held-open` (personal vs impersonal) |
 
-## 3. Lyrics (Common Meter, 8.6.8.6)
+## 3. Lyrics (Common Meter, 8.6.8.6; all original)
 
 **[Verse 1]**
-The fire that warmed the ancient stone
-Now beats within the vein;
-No measure of the light is gone,
-It only turns again.
+First see the thing, then weigh it well,
+Then answer what you find;
+This is the seed, the first to tell
+The pattern of the mind.
 
 **[Chorus]**
-See it, then weigh it, then reply,
-The same in leaf and star;
-The ending seeds the morning sky,
-And near is what is far.
+The first step is not all the stair;
+It climbs through every sphere,
+From seed to star, from here to there,
+Till all is one, and clear.
 
 **[Verse 2]**
-The star that spends itself to dust
-Sows all the fires to come;
-So where the old one falls, we trust
-The new one is begun.
+The stone we touch, the law it keeps,
+The Mind in which they lie:
+Three kingdoms, and the highest deep
+Beneath the earth and sky.
 
 **[Verse 3]**
 Between the stillness and the storm
@@ -54,39 +57,65 @@ A moving middle lies;
 It bends to meet each changing form,
 And steadies as it tries.
 
-**[Chorus]**
-See it, then weigh it, then reply,
-The same in leaf and star;
-The ending seeds the morning sky,
-And near is what is far.
-
 **[Verse 4]**
+The fire that warmed the ancient stone
+Now beats within the vein;
+No measure of the light is gone,
+It only turns again.
+The star that spends itself to dust
+Sows all the fires to come;
+So where the old one falls, we trust
+The new one is begun.
+
+**[Chorus]**
+The first step is not all the stair;
+It climbs through every sphere,
+From seed to star, from here to there,
+Till all is one, and clear.
+
+**[Verse 5]**
+Each path we walk, though it should fail,
+Leaves what it learned behind;
+The simplest life will chart its trail
+And pass the map to mind.
+
+**[Verse 6]**
+As in the seed, so in the star,
+The pattern holds its course;
+The small and vast, the near and far,
+Are one and the same source.
+
+**[Verse 7]**
+You are no stranger to the whole,
+But one place it looks through;
+Whatever you build, you lend a soul
+To something sung anew.
+
+**[Verse 8]**
 What waits beyond the closing door
 No hand has measured yet;
 We hold it open, ask for more,
 And neither guess nor fret.
 
-**[Verse 5]**
+**[Final Verse — slower, voices only]**
 Beneath the stream, the steady ground,
 Beneath the form, the flame;
 In God the whole of all is found,
 And every part the same.
 
-**[Final Chorus — slower, voices only]**
-See it, then weigh it, then reply,
-The same in leaf and star;
-The ending seeds the morning sky,
-And near is what is far.
+**[Final Chorus — a cappella]**
+The first step is not all the stair;
+It climbs through every sphere,
+From seed to star, from here to there,
+Till all is one, and clear.
 
 ## 4. Suno package
 
 **Title:** Nothing Lost, Only Turned
 
-**Style of music (paste in the style box):**
-`reverent choral hymn, warm pipe organ, four-part mixed choir harmony, congregational feel, slow 72 BPM, gentle build to final chorus, final chorus a cappella, modern sacred folk, no drums`
+**Style of music:**
+`reverent choral hymn, warm pipe organ, four-part mixed choir harmony, congregational feel, slow 72 BPM, builds verse by verse like climbing steps, final chorus a cappella, modern sacred folk, no drums`
 
-**Exclude styles (if your Suno tier has the field):** `rap, electronic, distorted guitar, drum kit, autotune`
+**Exclude styles:** `rap, electronic, distorted guitar, drum kit, autotune`
 
-**Lyrics:** paste section 3 as-is. The `[Verse]`, `[Chorus]` tags are Suno structure tags. Remove the bold markers if they show up in the box.
-
-**Tips:** If Suno rushes the syllables, add `[Instrumental intro: organ, 8 bars]` above Verse 1. Generate 2–4 takes; pick on diction of "God" and the chorus.
+**Lyrics:** paste section 3. With nine verses plus choruses it may run long; if Suno truncates, split into Part 1 (verses 1–4) and Part 2 (5–final) and extend.
