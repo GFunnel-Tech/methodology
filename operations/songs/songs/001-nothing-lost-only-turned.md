@@ -15,107 +15,100 @@
 
 Net: one strong hold, one divergence the song keeps open, one divergence it corrects. Disposition under the gate: **Documentation, not canon** (gate stages 1–3 only; nothing transcribed).
 
-## 2. Structure: a ladder up the layers (author: the base code is "simply the first step")
+## 2. Structure: one turn of the whole process (author, 2026-12-13)
 
-Each verse is one rung of `framework/layers.md`. The base code is verse 1 and is *not* the point; it is the foot of the stair. Layers V–VII (Garlick Equilibrium, Shepherd's Way, ACE) are business applications and are left for other songs. Layer III (φ, Process Density) is skipped here because I could not make it honest in one verse. [tag: assumption — verse-to-layer mapping is my choice; author may reorder]
+> Author's instruction: the Omni Process is **the entire process**. The base code is only its first step. The process of **quantum superposition and stability** is the best capture of it, **but it does not fully capture it.**
 
-| Verse | Layer | Secret | Tag + falsifier |
+So the song is not a ladder of layers. It is one turn of the cycle, and it ends by saying what the cycle leaves out. Carried as a **derivation, not physics**: v5.4's constructs (Line-Field, Knot-Line, Lamina) state zero novel predictions and carry four cautions: Bell, environmental decay rates, point-like quarks, the measurement problem. "Superposition then collapse" is used as the canon uses it (v5.4 §3; v5.2 run notes "collapse of the superposition, rebuilt"), not as a claim about how measurement works.
+
+| Verse | Stage of the cycle | Canon location | Tag + falsifier |
 |---|---|---|---|
-| 1 | 0 Base code | See → weigh → answer: the first step only | `forced` (definition) |
-| 2 | I Three Kingdoms | Matter, law, mind; the highest is the ground the others rest in (Mentalism) | `estimate`; the ground-ness of mind is the canon's claim and **held-open** between personal and impersonal. Falsifier: a derivation of mind from matter that closes the observer loop |
-| 3 | I.D Dynamic Middle | Not stillness, not storm; the balance moves | `estimate`; falsifier: a system optimal at a fixed point under changing conditions |
-| 4 | I.E Energy Continuation | Energy conserved, form changes; collapse seeds the next gradient | `measured` (conservation); `estimate` ("universal"); falsifier: a collapse that seeds no successor gradient |
-| 5 | I.F/I.G Observation, Capsule | Every path explored leaves its map; nothing of information is lost | `estimate`; identity is `held-open` (Part IX) |
-| 6 | II Correspondence | Same pattern in seed and star | `estimate`; falsifier: a scale where the base code is absent |
-| 7 | IV Co-Creator | The observer is a local focus of the whole, not a stranger to it | `assumption` (Mentalism-dependent); falsifier as verse 2 |
-| 8 | ⊙ Container, Variable Principle | Hold the unmeasured open; neither guess nor fret | `forced` (it is the method) |
-| 9 | I Part V | Ground beneath form; God as the whole, every part the same | `held-open` (personal vs impersonal) |
+| 1 | Superposition: all possibilities, none chosen | v5.4 §3 "the superposition" | `estimate` (derivation). Falsifier: a derivation of the cycle that needs no prior many-state |
+| 2 | Detect and collapse: one state, the rest kept as substrate | Base code as step one; Capsule I.G (nothing lost); v5.4 Stage 3 symmetry breaking (`forced` per Higgs/Kibble–Zurek) | `forced` for symmetry breaking; mapping to the base code is `estimate` |
+| 3 | Stability: a knot holds "for a moment" | v5.4 §2 loop, §3 closure; lifetime = 1/linewidth | `estimate`. Falsifier: a persistent form with no narrow linewidth |
+| 4 | The specific point: untie when the summed ripples of the whole arrive | v5.4 §3 final form (Fermi's rule, Gamow) | `estimate`; environmental term is real but usually negligible (caution 2) |
+| 5 | Collapse seeds the next gradient | I.E Resolution Four | `measured` in stars/apoptosis; "universal" `estimate`. Falsifier: a collapse that seeds no successor |
+| 6 | The loop is self-sustaining; same wheel at every scale | v5.4 §2; Correspondence | `estimate`. Falsifier: a scale with no tie/untie |
+| 7 | **What the picture does not capture** | v5.4 Gap 1: "first boundary proven-open"; v5.2 new variable "what carries the integration across the collapse?"; Part IX identity | `held-open`: Renewal-Floor, identity across the collapse, origin boundary |
+| Final | Ground beneath the form; God as the whole | Part V | `held-open` (personal vs impersonal) |
+
+The base code appears once, in verse 2, as the moment of detect-and-collapse. It is not named in the lyric.
 
 ## 3. Lyrics (Common Meter, 8.6.8.6; all original)
 
 **[Verse 1]**
-First see the thing, then weigh it well,
-Then answer what you find;
-This is the seed, the first to tell
-The pattern of the mind.
-
-**[Chorus]**
-The first step is not all the stair;
-It climbs through every sphere,
-From seed to star, from here to there,
-Till all is one, and clear.
+Before the choice, all paths were there,
+A hum of what might be;
+The many woven, light as air,
+Not yet one destiny.
 
 **[Verse 2]**
-The stone we touch, the law it keeps,
-The Mind in which they lie:
-Three kingdoms, and the highest deep
-Beneath the earth and sky.
+Then something saw, and weighed, and fell
+To one, and held it fast;
+The falling rang a ripple-bell
+That reached the first and last.
+
+**[Chorus]**
+Gather, and fall, and hold, and free,
+The wheel of everything;
+The end is where the seeds will be,
+And every end will sing.
 
 **[Verse 3]**
-Between the stillness and the storm
-A moving middle lies;
-It bends to meet each changing form,
-And steadies as it tries.
+And where the ripples met and bound,
+A knot stood still and true;
+A form, a stone, a star, a sound,
+And held as long as due.
 
 **[Verse 4]**
-The fire that warmed the ancient stone
-Now beats within the vein;
-No measure of the light is gone,
-It only turns again.
+Yet nothing holds without a door,
+Each knot has one release;
+The whole world's ripples, more and more,
+Arrive, and give it peace.
+
+**[Verse 5]**
 The star that spends itself to dust
 Sows all the fires to come;
 So where the old one falls, we trust
 The new one is begun.
 
 **[Chorus]**
-The first step is not all the stair;
-It climbs through every sphere,
-From seed to star, from here to there,
-Till all is one, and clear.
-
-**[Verse 5]**
-Each path we walk, though it should fail,
-Leaves what it learned behind;
-The simplest life will chart its trail
-And pass the map to mind.
+Gather, and fall, and hold, and free,
+The wheel of everything;
+The end is where the seeds will be,
+And every end will sing.
 
 **[Verse 6]**
-As in the seed, so in the star,
-The pattern holds its course;
-The small and vast, the near and far,
-Are one and the same source.
+So tied, and loosed, and tied again,
+It turns and needs no hand;
+In atom, cell, and minds of men,
+The same wheel, small and grand.
 
-**[Verse 7]**
-You are no stranger to the whole,
-But one place it looks through;
-Whatever you build, you lend a soul
-To something sung anew.
+**[Verse 7 — slower]**
+Yet all of this is but a part,
+A window, not the whole;
+What threads the fall from heart to heart
+No one has yet laid hold.
 
-**[Verse 8]**
-What waits beyond the closing door
-No hand has measured yet;
-We hold it open, ask for more,
-And neither guess nor fret.
-
-**[Final Verse — slower, voices only]**
+**[Final Verse — voices only]**
 Beneath the stream, the steady ground,
 Beneath the form, the flame;
 In God the whole of all is found,
 And every part the same.
 
 **[Final Chorus — a cappella]**
-The first step is not all the stair;
-It climbs through every sphere,
-From seed to star, from here to there,
-Till all is one, and clear.
+Gather, and fall, and hold, and free,
+The wheel of everything;
+The end is where the seeds will be,
+And every end will sing.
 
 ## 4. Suno package
 
 **Title:** Nothing Lost, Only Turned
 
 **Style of music:**
-`reverent choral hymn, warm pipe organ, four-part mixed choir harmony, congregational feel, slow 72 BPM, builds verse by verse like climbing steps, final chorus a cappella, modern sacred folk, no drums`
+`reverent choral hymn, warm pipe organ, four-part mixed choir harmony, congregational feel, slow 72 BPM, opens hushed and shimmering, swells at the chorus, verse 7 slows, final chorus a cappella, modern sacred folk, no drums`
 
 **Exclude styles:** `rap, electronic, distorted guitar, drum kit, autotune`
 
-**Lyrics:** paste section 3. With nine verses plus choruses it may run long; if Suno truncates, split into Part 1 (verses 1–4) and Part 2 (5–final) and extend.
+**Lyrics:** paste section 3. If Suno truncates, split at the second chorus (Part 1 = verses 1–5, Part 2 = 6–final) and extend.

@@ -7,7 +7,7 @@
 1. **Pick a source** from `corpus.md`. Public-domain text only (see rules).
 2. **Strip names.** Keep "God". Remove every other proper name or title of a figure (Jesus, Christ, Mohammed, Allah-as-name-of-a-prophet-context, Buddha, Krishna, etc.). Quote the stripped text; never edit a copyrighted text.
 3. **Compare** to the canon: where it *holds*, *diverges*, or is *outside scope*. Every comparison is a correspondence claim, tagged. A match is not proof (canon's own rule: correspondence is evidence of pattern, not of cause).
-4. **Choose secrets** from the canon. Each secret is a tagged claim with a source line and a falsifier. A secret the canon marks held-open stays held-open in the lyric.
+4. **Choose secrets.** The Omni Process is the *entire* process; the base code is only its first step. The best single capture is the superposition → collapse → stability → untie loop (v5.4 §2–3), and the song must also say what that capture leaves out (author, 2026-12-13). **Choose secrets** from the canon. Each secret is a tagged claim with a source line and a falsifier. A secret the canon marks held-open stays held-open in the lyric.
 5. **Write original verses** in hymn form (Common Meter 8.6.8.6 by default, so any common hymn tune also fits). Original words only.
 6. **Decode sheet** beside every song: which line carries which secret, its tag, its canon location.
 7. **Suno package**: style prompt + lyrics with structure tags, ready to paste. Generate, listen, iterate.
