@@ -13,6 +13,8 @@
 | "…forgotten as a dream" — nothing remains | Information conservation is "structurally guaranteed"; identity continuation is the **deepest open variable** (Part IX) | **Diverges on "forgotten"**; canon says information is not lost. The song says "nothing lost" about energy/information and asks about identity | measured (first law) / held-open (identity) |
 | "A thousand ages… like an evening gone" — time depends on vantage | Multi-Level Observation Principle (Layer I.F) | **Loose correspondence only** | assumption — falsifier: no operational definition of vantage-dependent duration is derived |
 
+**Correction (author, this session): the base code is not the methodology. The song under-represents the whole and is held for rework (gate stage 7).**
+
 Net: one strong hold, one divergence the song keeps open, one divergence it corrects. Disposition under the gate: **Documentation, not canon** (gate stages 1–3 only; nothing transcribed).
 
 ## 2. Secrets encoded (decode sheet)
@@ -24,7 +26,7 @@ Net: one strong hold, one divergence the song keeps open, one divergence it corr
 | V3 | The Dynamic Middle: not stillness, not storm; the balance point *moves* | Yin/Yang & Dynamic Middle (v5.1 L655–779) | `estimate`; falsifier: a system that stays optimal at a fixed point under changing conditions |
 | V4 | The Variable Principle: hold the unmeasured open, neither guess nor fret | Variable Principle (AGENTS.md) | `forced` (it is the method) |
 | V5 | Same algorithm at every scale; the ground beneath the forms | Correspondence; Layer 0 | `estimate`; falsifier: a scale where DETECT→PROCESS→RESPOND is absent |
-| Chorus | **See it, weigh it, answer** = DETECT → PROCESS → RESPOND | Layer 0 | `forced` (definition of the base code) |
+| Chorus | **See it, weigh it, answer** = the base code only (Layer 0). **It is not the methodology**: the Omni Process is the whole, from the origin of creation through all things to thought and self. This chorus is a placeholder pending the author's choice of what the song's central secret should be | Layer 0 | `forced` (definition of the base code); **superseded: needs rework** |
 
 ## 3. Lyrics (Common Meter, 8.6.8.6)
 
