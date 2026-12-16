@@ -10,6 +10,14 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: Wuji energy and the electromagnetic (no version affected)
+
+Adds [`substrate/2026-12-16-wuji-energy-electromagnetic.md`](substrate/2026-12-16-wuji-energy-electromagnetic.md). Records two author statements and reads them against standard electromagnetism and optics: polarised light is a measured system with the form of the author's equation, and its ellipticity is the residue the equation note derived.
+
+- **Caution:** the physics is borrowed and was recalled, not retrieved. It grounds the form and tests nothing about groups. Forcing Test B fails.
+- **Opened:** one candidate prediction (equal poles with unequal speed give a steady rotation and no overstep), untested.
+- **Not changed:** no released version, no audit record, no variable. Gate disposition: held for rework.
+
 ### 2026-12-16 — Substrate: author rulings on A + B = Ci (no version affected)
 
 Adds [`substrate/2026-12-16-author-rulings-mirror-opposites.md`](substrate/2026-12-16-author-rulings-mirror-opposites.md). The author confirmed the vortex-pair reading of the equation and ruled that A and B are mirror opposites. No released version, audit record or variable is changed; the reading is a stipulation until tested.
