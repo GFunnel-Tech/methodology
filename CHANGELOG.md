@@ -10,6 +10,13 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: A + B = Ci (no version affected)
+
+Adds [`substrate/2026-12-16-a-plus-b-equals-ci.md`](substrate/2026-12-16-a-plus-b-equals-ci.md). Records the author's equation and shows one form in which it is exactly true: two equal vortices turning opposite ways sum to the sine on the line times i. Derives the equation as a balance test and as a method for extracting the template from cases.
+
+- **Caution:** the form is Euler's identity (borrowed); it is one form that fits, chosen by the recording AI. Forcing Test B fails.
+- **Not changed:** no released version, no audit record, no variable. Gate disposition: held for rework; no independent filter passed on the claim.
+
 ### 2026-12-16 — Substrate: the sine, the vortex and the detection matrix (no version affected)
 
 Adds [`substrate/2026-12-16-sine-vortex-detection-matrix.md`](substrate/2026-12-16-sine-vortex-detection-matrix.md). Records the author's image of a sine turned into a vortex with subunits seen down the line and a detection matrix, and reads it as a helix: two components a quarter-turn apart whose total is constant and whose end view is a closed circle.
