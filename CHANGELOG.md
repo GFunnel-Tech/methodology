@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: two frequencies, the turning template (no version affected)
+
+Adds [`substrate/2026-12-16-two-frequencies-turning-template.md`](substrate/2026-12-16-two-frequencies-turning-template.md). The author ruled that Yin and Yang can be two different frequencies. The note withdraws the contrary inference in the Forcing Test note, removes the logged conflict with Principle III, and derives a rate and direction for the moving middle. Nothing measured; no released version, audit record or variable is changed. Gate disposition: held for rework.
+
 ### 2026-12-16 — Substrate: Forcing Test on the quantum and the electromagnetic (no version affected)
 
 Adds [`substrate/2026-12-16-forcing-test-quantum-electromagnetic.md`](substrate/2026-12-16-forcing-test-quantum-electromagnetic.md). A classification run at the author's request. Output: the quantum is the Wuji of the electromagnetic and its mirror; forced-fill conditional on two author stipulations, a live hypothesis beyond them. Nothing measured; no released version, audit record or variable is changed. Disposition: accepted-pending-author.
