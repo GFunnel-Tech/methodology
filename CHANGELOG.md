@@ -10,6 +10,15 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: the sine, the vortex and the detection matrix (no version affected)
+
+Adds [`substrate/2026-12-16-sine-vortex-detection-matrix.md`](substrate/2026-12-16-sine-vortex-detection-matrix.md). Records the author's image of a sine turned into a vortex with subunits seen down the line and a detection matrix, and reads it as a helix: two components a quarter-turn apart whose total is constant and whose end view is a closed circle.
+
+- **Found:** Principle III defines Yin and Yang as two frequencies; the image makes them one frequency out of step. v5.4 §1 says a line has no substructure; the image gives it subunits. Logged, not resolved.
+- **Changed in the working draft, by supersession not edit:** lag and overstep become one sequence with a sealed order of events.
+- **Caution:** the geometry, phase matching and damped response are standard mathematics (borrowed). Forcing Test B fails.
+- **Not changed:** no released version, no audit record, no variable. Gate disposition: held for rework; no independent filter passed.
+
 ### 2026-12-16 — Substrate: Yin / Yang / Wuji mechanism, first full draft (no version affected)
 
 Adds [`substrate/2026-12-16-yin-yang-wuji-mechanism.md`](substrate/2026-12-16-yin-yang-wuji-mechanism.md). Records four further author statements, including "Wuji is the whole" and "the goal of Wuji is the complete circuit", and derives the mechanism from the Master Meta-Algorithm: characters, tagged gap fills, an eight-cell Detect / Process / Respond interaction template, and a check against every layer and the ten domains.
