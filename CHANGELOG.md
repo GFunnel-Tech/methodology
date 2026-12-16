@@ -10,6 +10,13 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: Yin motherly, Yang masculine; canon's "Defense" row (no version affected)
+
+Adds [`substrate/2026-12-16-yin-motherly-yang-masculine.md`](substrate/2026-12-16-yin-motherly-yang-masculine.md). Explains canon's chess row and separates sheltering (Yin) from guarding the edge (Yang), reducing a logged conflict to wording.
+
+- **Proposed, not applied:** a wording change to the chess row. A maintainer decision.
+- **Not changed:** no released version, no audit record, no variable.
+
 ### 2026-12-16 — Substrate: two frequencies, the turning template (no version affected)
 
 Adds [`substrate/2026-12-16-two-frequencies-turning-template.md`](substrate/2026-12-16-two-frequencies-turning-template.md). The author ruled that Yin and Yang can be two different frequencies. The note withdraws the contrary inference in the Forcing Test note, removes the logged conflict with Principle III, and derives a rate and direction for the moving middle. Nothing measured; no released version, audit record or variable is changed. Gate disposition: held for rework.
