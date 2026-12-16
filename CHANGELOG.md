@@ -10,6 +10,13 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: Yin + Yang = Wuji baseline (no version affected)
+
+Adds [`substrate/2026-12-16-yin-yang-wuji-baseline.md`](substrate/2026-12-16-yin-yang-wuji-baseline.md). The author gave four statements as the starting point of a comparison: Yin + Yang = Wuji; Yin as community, gathering, nurturing and feeding; Yang as protection; an equilibrium that suddenly changes and creates an overstep. The note compares them with v5.1 Layer I.D, CLAIM-005 and RUN-005, and seals three expectations before a transcript is brought in.
+
+- **Found:** Wuji is in no released version. Canon files "Defense" under Yin, which conflicts on its face with "Yang is protective"; logged, not resolved.
+- **Not changed:** no released version, no audit record, no variable. Gate disposition: held for rework; no independent filter passed.
+
 ### 2026-12-13 — Author clarification: the base code is the first step; guard moved into the always-read files (documentation fix; no version affected)
 
 Adds [`substrate/2026-12-13-omni-process-is-the-whole.md`](substrate/2026-12-13-omni-process-is-the-whole.md). The author stated that `DETECT → PROCESS → RESPOND` is "simply the first step", that the Omni Process is the entire process, and that superposition and stability is the best capture but does not fully capture it. The 2026-12-09 fix had corrected definitions only; an AI still reduced the methodology to its base code in a later session.
