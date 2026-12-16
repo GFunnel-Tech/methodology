@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: author rulings on A + B = Ci (no version affected)
+
+Adds [`substrate/2026-12-16-author-rulings-mirror-opposites.md`](substrate/2026-12-16-author-rulings-mirror-opposites.md). The author confirmed the vortex-pair reading of the equation and ruled that A and B are mirror opposites. No released version, audit record or variable is changed; the reading is a stipulation until tested.
+
 ### 2026-12-16 — Substrate: A + B = Ci (no version affected)
 
 Adds [`substrate/2026-12-16-a-plus-b-equals-ci.md`](substrate/2026-12-16-a-plus-b-equals-ci.md). Records the author's equation and shows one form in which it is exactly true: two equal vortices turning opposite ways sum to the sine on the line times i. Derives the equation as a balance test and as a method for extracting the template from cases.
