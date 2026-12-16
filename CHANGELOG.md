@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: scalar quantum, travelling vortex (no version affected)
+
+Adds [`substrate/2026-12-16-scalar-quantum-travelling-vortex.md`](substrate/2026-12-16-scalar-quantum-travelling-vortex.md). The author's analogy is checked against standard physics and holds with one correction: what thins with distance is strength per area, not the amount in each quantum. No released version, audit record or variable is changed. Gate disposition: held for rework.
+
 ### 2026-12-16 — Substrate: the law as a space, the standing field (no version affected)
 
 Adds [`substrate/2026-12-16-law-as-space-standing-field.md`](substrate/2026-12-16-law-as-space-standing-field.md). The author stated that the law is a space that can be filled and that, filled, it is a standing field. The note withdraws one conclusion of the previous note (that the law, being a definition, predicts nothing) and reads overstep as a loss from the container. No released version, audit record or variable is changed. Gate disposition: held for rework.
