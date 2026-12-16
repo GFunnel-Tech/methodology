@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: the law as a space, the standing field (no version affected)
+
+Adds [`substrate/2026-12-16-law-as-space-standing-field.md`](substrate/2026-12-16-law-as-space-standing-field.md). The author stated that the law is a space that can be filled and that, filled, it is a standing field. The note withdraws one conclusion of the previous note (that the law, being a definition, predicts nothing) and reads overstep as a loss from the container. No released version, audit record or variable is changed. Gate disposition: held for rework.
+
 ### 2026-12-16 — Substrate: the neutral is the law of definition (no version affected)
 
 Adds [`substrate/2026-12-16-neutral-is-the-law-of-definition.md`](substrate/2026-12-16-neutral-is-the-law-of-definition.md). The author stated that the neutral, the "=", is the law of definition. Recorded as a stipulation: the mechanism is now one definition and four testable statements. No released version, audit record or variable is changed.
