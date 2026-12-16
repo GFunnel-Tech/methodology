@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: the neutral is the law of definition (no version affected)
+
+Adds [`substrate/2026-12-16-neutral-is-the-law-of-definition.md`](substrate/2026-12-16-neutral-is-the-law-of-definition.md). The author stated that the neutral, the "=", is the law of definition. Recorded as a stipulation: the mechanism is now one definition and four testable statements. No released version, audit record or variable is changed.
+
 ### 2026-12-16 — Substrate: Wuji energy and the electromagnetic (no version affected)
 
 Adds [`substrate/2026-12-16-wuji-energy-electromagnetic.md`](substrate/2026-12-16-wuji-energy-electromagnetic.md). Records two author statements and reads them against standard electromagnetism and optics: polarised light is a measured system with the form of the author's equation, and its ellipticity is the residue the equation note derived.
