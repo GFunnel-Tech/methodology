@@ -10,6 +10,14 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-16 — Substrate: Yin / Yang / Wuji mechanism, first full draft (no version affected)
+
+Adds [`substrate/2026-12-16-yin-yang-wuji-mechanism.md`](substrate/2026-12-16-yin-yang-wuji-mechanism.md). Records four further author statements, including "Wuji is the whole" and "the goal of Wuji is the complete circuit", and derives the mechanism from the Master Meta-Algorithm: characters, tagged gap fills, an eight-cell Detect / Process / Respond interaction template, and a check against every layer and the ten domains.
+
+- **Found:** canon assigns Yang to the First Kingdom in Layer I.D and the Masculine to the Second in Principle VII; under the author's definitions Layer I.D's poles and Layer V's BEAS quadrants would read differently. Logged, not resolved.
+- **Caution:** the two-error core of the template is standard signal-detection form (borrowed). Forcing Test B fails; novel predictions so far: zero.
+- **Not changed:** no released version, no audit record, no variable. Gate disposition: held for rework; no independent filter passed.
+
 ### 2026-12-16 — Substrate: Yin + Yang = Wuji baseline (no version affected)
 
 Adds [`substrate/2026-12-16-yin-yang-wuji-baseline.md`](substrate/2026-12-16-yin-yang-wuji-baseline.md). The author gave four statements as the starting point of a comparison: Yin + Yang = Wuji; Yin as community, gathering, nurturing and feeding; Yang as protection; an equilibrium that suddenly changes and creates an overstep. The note compares them with v5.1 Layer I.D, CLAIM-005 and RUN-005, and seals three expectations before a transcript is brought in.
