@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: a second party's system stated whole (no version affected)
+
+Adds [`substrate/2026-12-17-paul-idea-whole-as-he-sees-it.md`](substrate/2026-12-17-paul-idea-whole-as-he-sees-it.md). At the author's request, assembles the imported material from four sources into one account in its originator's terms. A report; the material stays quarantined. No version text is changed.
+
 ### 2026-12-17 — Substrate: author adopts the four-term structure (no version affected)
 
 Adds [`substrate/2026-12-17-author-ruling-adopts-four-term-structure.md`](substrate/2026-12-17-author-ruling-adopts-four-term-structure.md). Records the author's adoption of Wuji (plan), Kora (neutral), Yin and Yang, Ju (whole) as a stipulation, with a reading rule for earlier session notes and a logged conflict with v5.4 Stage 1. No version text is changed.
