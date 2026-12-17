@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: stored-scan checks, sealed expectations (no version affected)
+
+Adds [`substrate/2026-12-17-stored-scan-checks-sealed-expectations.md`](substrate/2026-12-17-stored-scan-checks-sealed-expectations.md). Seals what five checks on stored scan sessions should show if the numbers are generated, before any result is seen. Asserts nothing about any device; no version text is changed.
+
 ### 2026-12-17 — Substrate: device repository reading and plant screening protocol (no version affected)
 
 Adds [`substrate/2026-12-17-device-lab-reading-and-plant-screening-protocol.md`](substrate/2026-12-17-device-lab-reading-and-plant-screening-protocol.md). Records what the device files establish, corrects the unverified output figures in the claims map by follow-on note, and drafts the first-rung plant protocol and a repeat-scan check. Asserts nothing about any device; all device claims remain quarantined; no version text is changed.
