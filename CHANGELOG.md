@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: correction of attribution; Paul's answers scored (no version affected)
+
+Adds [`substrate/2026-12-17-paul-answers-and-attribution-correction.md`](substrate/2026-12-17-paul-answers-and-attribution-correction.md). Corrects, by follow-on note, the two rulings notes of this date: the statements they recorded as the author's were a second party's words relayed by the author. Those statements return to quarantine. No version text is changed.
+
 ### 2026-12-17 — Substrate: author rulings on Ju (no version affected)
 
 Adds [`substrate/2026-12-17-author-rulings-ju-is-wuji-operating.md`](substrate/2026-12-17-author-rulings-ju-is-wuji-operating.md). Records two author statements as stipulations and what they settle. No version text is changed.
