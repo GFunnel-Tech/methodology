@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: claims map and test ladder for frequency technology (no version affected)
+
+Adds [`substrate/2026-12-17-frequency-technology-claims-map.md`](substrate/2026-12-17-frequency-technology-claims-map.md). At the author's request, orders the tests that would show whether a frequency device does what is claimed, starting with plants. Asserts nothing about the device; all device claims remain quarantined; no version text is changed.
+
 ### 2026-12-17 — Substrate: design for a blinded test of a device claim (no version affected)
 
 Adds [`substrate/2026-12-17-device-skin-healing-test-design.md`](substrate/2026-12-17-device-skin-healing-test-design.md). At the author's request, a sham-controlled test design for a claim that is non-self and quarantined under the acceptance gate. It asserts nothing about the device and changes no version text.
