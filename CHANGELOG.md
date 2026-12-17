@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: twelve algorithms extracted, zero point to Being (no version affected)
+
+Adds [`substrate/2026-12-17-algorithms-extracted-zero-point-to-being.md`](substrate/2026-12-17-algorithms-extracted-zero-point-to-being.md). At the author's request, the usable procedures in the session's material are written out in the per-layer algorithm format and placed along the line from creation to self, with the evidence and the remaining gap at each station. All twelve are candidates held for rework; canon is unchanged.
+
 ### 2026-12-17 — Substrate: immunity test, sealed and scored (no version affected)
 
 Adds [`substrate/2026-12-17-immunity-test-sealed-expectations.md`](substrate/2026-12-17-immunity-test-sealed-expectations.md) (committed before retrieval) and [`substrate/2026-12-17-immunity-test-results.md`](substrate/2026-12-17-immunity-test-results.md). At the author's request the four Layer I.D candidates, and then every part of the methodology, were scored against published immune measurements (PubMed abstracts). Corrections to canon rules are proposed, not applied; nothing is accepted and no version text is changed.
