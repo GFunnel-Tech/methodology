@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: immunity test, sealed and scored (no version affected)
+
+Adds [`substrate/2026-12-17-immunity-test-sealed-expectations.md`](substrate/2026-12-17-immunity-test-sealed-expectations.md) (committed before retrieval) and [`substrate/2026-12-17-immunity-test-results.md`](substrate/2026-12-17-immunity-test-results.md). At the author's request the four Layer I.D candidates, and then every part of the methodology, were scored against published immune measurements (PubMed abstracts). Corrections to canon rules are proposed, not applied; nothing is accepted and no version text is changed.
+
 ### 2026-12-17 — Substrate: what the comparison can fill (no version affected)
 
 Adds [`substrate/2026-12-17-what-the-comparison-can-fill.md`](substrate/2026-12-17-what-the-comparison-can-fill.md). At the author's request, lists which existing open items the Yin/Yang/Wuji session bears on. Four candidate fills, all in Layer I.D; three partial; Gaps 1–5 and W1 not filled. Every candidate is held for rework; nothing is accepted and no canon text is changed.
