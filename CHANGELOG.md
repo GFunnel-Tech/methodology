@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: design for a blinded test of a device claim (no version affected)
+
+Adds [`substrate/2026-12-17-device-skin-healing-test-design.md`](substrate/2026-12-17-device-skin-healing-test-design.md). At the author's request, a sham-controlled test design for a claim that is non-self and quarantined under the acceptance gate. It asserts nothing about the device and changes no version text.
+
 ### 2026-12-17 — Substrate: human-domain test, sealed and scored (no version affected)
 
 Adds [`substrate/2026-12-17-human-domain-test-sealed-expectations.md`](substrate/2026-12-17-human-domain-test-sealed-expectations.md) (committed before retrieval) and [`substrate/2026-12-17-human-domain-test-results.md`](substrate/2026-12-17-human-domain-test-results.md). The twelve candidate algorithms, plus Layers IV and VI, scored against published measurements of human perception, judgment, memory, learning and well-being. Two steps fail and are reworded as proposals; nothing is accepted and no version text is changed.
