@@ -10,6 +10,16 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: the recording compared with the sealed expectations (no version affected)
+
+Adds [`substrate/2026-12-17-transcript-comparison.md`](substrate/2026-12-17-transcript-comparison.md). The transcript of the 2026-12-16 recording is scored against the seven expectations sealed before it was seen: one holds, one partly, five do not.
+
+- **Origin corrected:** most of the Yin / Yang / Wuji framework recorded on 2026-12-16 as "the author's" is a second speaker's methodology, relayed by the author. It is non-self under the acceptance gate.
+- **Withdrawn (by supersession; earlier notes not edited):** the middle as "not a third thing"; Wuji as the first step; A and B as Yin and Yang; the Forcing Test fill on the quantum and the electromagnetic (returned to held).
+- **Quarantined:** five medical and physical claims made in the recording. Not transcribed, not usable as support.
+- **Not filed:** the transcript, which contains third parties' personal and health details.
+- **Not changed:** no released version, no audit record, no variable.
+
 ### 2026-12-16 — Substrate: Yin motherly, Yang masculine; canon's "Defense" row (no version affected)
 
 Adds [`substrate/2026-12-16-yin-motherly-yang-masculine.md`](substrate/2026-12-16-yin-motherly-yang-masculine.md). Explains canon's chess row and separates sheltering (Yin) from guarding the edge (Yang), reducing a logged conflict to wording.
