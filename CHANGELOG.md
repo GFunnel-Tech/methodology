@@ -10,6 +10,15 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: Paul's Wuji methodology classified (no version affected)
+
+Adds [`substrate/2026-12-17-paul-wuji-methodology-breakdown.md`](substrate/2026-12-17-paul-wuji-methodology-breakdown.md). At the author's request, the second speaker's framework is broken into 64 statements, each classified against reality and against canon.
+
+- **Found:** the structural frame (a law draws a boundary; the boundary makes two poles; the three are a circuit; circuits nest) mostly agrees with or adds to canon. Six statements are named as candidates for harmonising. None is tested.
+- **Found:** one rule ("move the neutral, not the poles") conflicts with Layer I.D algorithm step 7 as written and agrees with RUN-005's measurement.
+- **Quarantined:** the health and device claims; the physics vocabulary ("scalar", "quantum" as standing field).
+- **Not changed:** no released version, no audit record, no variable. The framework is non-self and is not adopted.
+
 ### 2026-12-17 — Substrate: the recording compared with the sealed expectations (no version affected)
 
 Adds [`substrate/2026-12-17-transcript-comparison.md`](substrate/2026-12-17-transcript-comparison.md). The transcript of the 2026-12-16 recording is scored against the seven expectations sealed before it was seen: one holds, one partly, five do not.
