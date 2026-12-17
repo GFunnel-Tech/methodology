@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: author rulings on Ju (no version affected)
+
+Adds [`substrate/2026-12-17-author-rulings-ju-is-wuji-operating.md`](substrate/2026-12-17-author-rulings-ju-is-wuji-operating.md). Records two author statements as stipulations and what they settle. No version text is changed.
+
 ### 2026-12-17 — Substrate: author rulings on Wuji and Kora (no version affected)
 
 Adds [`substrate/2026-12-17-author-rulings-wuji-is-the-all-kora.md`](substrate/2026-12-17-author-rulings-wuji-is-the-all-kora.md). Records four author statements as stipulations and what they settle in the session notes. No version text is changed.
