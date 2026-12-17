@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-17 — Substrate: second recording broken down (no version affected)
+
+Adds [`substrate/2026-12-17-second-recording-wuji-kora-ju-dragons.md`](substrate/2026-12-17-second-recording-wuji-kora-ju-dragons.md). Breaks a second imported recording down against the methodology; records a naming conflict over "Wuji" for the author to rule on. All imported material remains quarantined; no version text is changed.
+
 ### 2026-12-17 — Substrate: stored-scan checks, sealed expectations (no version affected)
 
 Adds [`substrate/2026-12-17-stored-scan-checks-sealed-expectations.md`](substrate/2026-12-17-stored-scan-checks-sealed-expectations.md). Seals what five checks on stored scan sessions should show if the numbers are generated, before any result is seen. Asserts nothing about any device; no version text is changed.
