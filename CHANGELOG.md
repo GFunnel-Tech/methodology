@@ -10,6 +10,10 @@ This changelog records *what each iteration moved* — not marketing notes, but 
 
 These entries change how the work is published, not what it claims. **No version, no base code, and no variable is affected.**
 
+### 2026-12-18 — Substrate: gap fills and a draft working method (no version affected)
+
+Adds [`substrate/2026-12-18-filling-the-nine-gaps-in-pauls-account.md`](substrate/2026-12-18-filling-the-nine-gaps-in-pauls-account.md) and [`substrate/2026-12-18-ampliphi-working-method-draft.md`](substrate/2026-12-18-ampliphi-working-method-draft.md). At the author's request, fills what can be filled in an imported account from the methodology's own algorithms and test results, and drafts a small working procedure for one business. Both are candidates held for rework; no version text is changed.
+
 ### 2026-12-17 — Substrate: a second party's system stated whole (no version affected)
 
 Adds [`substrate/2026-12-17-paul-idea-whole-as-he-sees-it.md`](substrate/2026-12-17-paul-idea-whole-as-he-sees-it.md). At the author's request, assembles the imported material from four sources into one account in its originator's terms. A report; the material stays quarantined. No version text is changed.
